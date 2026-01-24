@@ -67,4 +67,4 @@ To use the demo app, do the following:
 
 * The micronaut application uses a PostgreSQL database and H2 for testing.
 * The test coverage is low
-  * There is a limitation when dealing with the one to many relationship for Kennelling Characteristic, the update is not fully implemented because of a mismatch between Postgres and H2 using the `ON CONFLICT`
+* There is a limitation when dealing with the one to many relationship for Kennelling Characteristic, the update is not fully implemented because of a mismatch between Postgres and H2 using the `ON CONFLICT`

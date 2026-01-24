@@ -1,0 +1,1 @@
+UPDATE kennelling_characteristics SET date_deleted = :dateDeleted WHERE characteristic_id = :id

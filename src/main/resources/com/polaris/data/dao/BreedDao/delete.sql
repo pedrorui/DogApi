@@ -1,0 +1,1 @@
+UPDATE breeds SET date_deleted = :dateDeleted WHERE breed_id = :id

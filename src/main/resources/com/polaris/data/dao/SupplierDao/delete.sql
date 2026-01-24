@@ -1,0 +1,1 @@
+UPDATE suppliers SET date_deleted = :dateDeleted WHERE supplier_id = :id

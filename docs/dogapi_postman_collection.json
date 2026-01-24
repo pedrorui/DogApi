@@ -1,0 +1,323 @@
+{
+  "info": {
+    "name": "dogApi",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Breed: GetById",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{host}}/api/breeds/2",
+          "protocol": "",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "breeds",
+            "2"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "Characteristics: GetById",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{host}}/api/kennellingcharacteristics/2",
+          "protocol": "",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "kennellingcharacteristics",
+            "2"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "Dog: Create",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{host}}/api/dogs",
+          "protocol": "",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "dogs"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Cosmo\",\n  \"breedId\": 3,\n  \"supplierId\": 1,\n  \"badgeId\": \"K9-1010\",\n  \"gender\": \"MALE\",\n  \"birthDate\": \"2020-05-15\",\n  \"acquiredDate\": \"2021-06-01\",\n  \"currentStatus\": \"IN_TRAINING\",\n  \"characteristics\": [\n    {\n      \"id\": 1,\n      \"notes\": \"Keep at end of row away from other males.\"\n    },\n    {\n      \"id\": 3,\n      \"notes\": \"Needs toy rotation daily.\"\n    }\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Dog: Filter",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{host}}/api/dogs?breed=german&page=1&size=6&sort=name,desc",
+          "protocol": "",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "dogs?breed=german&page=1&size=6&sort=name,desc"
+          ],
+          "query": [
+            {
+              "key": "breed",
+              "value": "german"
+            },
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "size",
+              "value": "6"
+            },
+            {
+              "key": "sort",
+              "value": "name,desc"
+            }
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "Dog: GetAll",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{host}}/api/dogs/dogs?page=3&size=2",
+          "protocol": "",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "dogs",
+            "dogs?page=3&size=2"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "3"
+            },
+            {
+              "key": "size",
+              "value": "2"
+            }
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "Dog: GetById",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{host}}/api/dogs/10",
+          "protocol": "",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "dogs",
+            "10"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "Dog: Update",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{host}}/api/dogs/2",
+          "protocol": "",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "dogs",
+            "2"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Bella\",\n  \"breedId\": 2,\n  \"supplierId\": 2,\n  \"badgeId\": \"K9-1002\",\n  \"gender\": \"FEMALE\",\n  \"birthDate\": \"2021-02-10\",\n  \"acquiredDate\": \"2022-03-15\",\n  \"currentStatus\": \"IN_SERVICE\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Supplier: GetById",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{host}}/api/suppliers/2",
+          "protocol": "",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "suppliers",
+            "2"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "Breed: Create",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{host}}/api/breeds",
+          "protocol": "",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "breeds"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Alaskan Klee Kai\",\n  \"description\": \"Loyal, Intelligent, Vigilant\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Supplier: Create",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "{{host}}/api/suppliers",
+          "protocol": "",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "suppliers"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Old Heritage Breeders\",\n  \"contactPerson\": \"Jane Miller\",\n  \"phone\": \"555-0289\",\n  \"email\": \"info@oldheritagebreeders.net\",\n  \"address\": \"446 Rural Lane, Ohio\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "host",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}

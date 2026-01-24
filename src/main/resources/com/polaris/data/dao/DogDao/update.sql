@@ -1,0 +1,12 @@
+UPDATE dogs SET name = :name,
+                breed_id = :breedId,
+                supplier_id = :supplierId,
+                badge_id = :badgeId,
+                gender = :gender,
+                birth_date = :birthDate,
+                date_acquired = :dateAcquired,
+                current_status = :currentStatus,
+                leaving_date = :leavingDate,
+                leaving_reason = :leavingReason,
+                updated_at = :dateUpdated
+WHERE dog_id = :id

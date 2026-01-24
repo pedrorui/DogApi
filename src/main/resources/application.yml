@@ -1,0 +1,23 @@
+micronaut:
+  application:
+    name: dogapi
+  server:
+    port: 8080
+    context-path: /api
+
+datasources:
+  default:
+    url: jdbc:postgresql://localhost:5432/dogs_db
+    username: sa
+    password: password
+    driver-class-name: org.postgresql.Driver
+    dialect: POSTGRES
+    schema-generate: NONE
+
+flyway:
+  datasources:
+    default:
+      enabled: true
+
+logger:
+  name: dogApplication

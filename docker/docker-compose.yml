@@ -1,0 +1,41 @@
+services:
+  dogapi:
+    build: .
+    container_name: dogapi
+    image: dogapi:latest
+    depends_on:
+      postgres:
+        condition: service_healthy
+        restart: true
+    ports:
+      - "8080:8080"
+    volumes:
+      - ${ROOT_FOLDER}/build/libs:/app:rw
+      - ${ROOT_FOLDER}/logs:/logs:rw
+
+  postgres:
+    image: postgres:latest
+    container_name: postgres_dogs_db
+    restart: always
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      retries: 5
+      start_period: 30s
+      timeout: 10s
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASS}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+volumes:
+  postgres_data:
+    driver: local
+    driver_opts:
+      type: none
+      device: ${ROOT_FOLDER}/database
+      o: bind

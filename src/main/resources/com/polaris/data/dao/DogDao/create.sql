@@ -1,0 +1,18 @@
+INSERT INTO dogs(name,
+                 breed_id,
+                 supplier_id,
+                 badge_id,
+                 gender,
+                 birth_date,
+                 date_acquired,
+                 current_status,
+                 created_at)
+VALUES(:name,
+       :breedId,
+       :supplierId,
+       :badgeId,
+       :gender,
+       :birthDate,
+       :dateAcquired,
+       :currentStatus,
+       :dateCreated)
